@@ -40,7 +40,7 @@ Sonora doit produire **de vraies chansons complètes**, pas rester au stade de P
 
 **Prochain travail autonome** : éviter de rouvrir M02 tant que sa revue textuelle est en attente ; exploiter le retour M08 dans le bestiaire s'il manque, puis préparer une hypothèse musicale/pédagogique réellement discriminante à partir du vocabulaire non connu, sans Suno avant approbation. Les nouvelles chansons doivent relire `docs/CREATIVE_FEEDBACK_RULES.md` et le diagnostic lexical avant rédaction. Priorité aux résultats écoutables et au progrès pédagogique, pas aux formalités Git.
 
-**Simplification approuvée** : une approbation humaine explicite de paroles inchangées suffit ; ne pas bloquer un texte déjà approuvé sur un hash cryptographique. Conserver un contrôle simple d'identité du texte, de budget réel et de doublons. La suppression effective des anciens scripts de gate doit être faite dans une PR technique séparée, testée et fusionnée selon les règles du workflow.
+**Contrôle d'approbation — proposition à harmoniser avec la PR #25** : l'approbation humaine explicite porte sur les paroles exactes. Conserver le SHA-256 comme vérification technique automatique que le texte généré est bien celui approuvé, sans demander à Vincent de calculer ou fournir lui-même une empreinte. La PR #25 exige aussi une preuve et une date d'approbation ; ces exigences restent en vigueur tant que la politique n'est pas explicitement modifiée. Aucune approbation de nouvelles paroles ni autorisation Suno ne découle de cette proposition.
 
 ## Intégration Suno — vérifiée le 2 novembre 2026
 
